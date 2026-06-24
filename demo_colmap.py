@@ -23,13 +23,13 @@ import trimesh
 import pycolmap
 
 
-from vggt.models.vggt import VGGT
-from vggt.utils.load_fn import load_and_preprocess_images_square
-from vggt.utils.pose_enc import pose_encoding_to_extri_intri
-from vggt.utils.geometry import unproject_depth_map_to_point_map
-from vggt.utils.helper import create_pixel_coordinate_grid, randomly_limit_trues
-from vggt.dependency.track_predict import predict_tracks
-from vggt.dependency.np_to_pycolmap import batch_np_matrix_to_pycolmap, batch_np_matrix_to_pycolmap_wo_track
+from preproc_another.vggt.vggt.models.vggt import VGGT
+from preproc_another.vggt.vggt.utils.load_fn import load_and_preprocess_images_square
+from preproc_another.vggt.vggt.utils.pose_enc import pose_encoding_to_extri_intri
+from preproc_another.vggt.vggt.utils.geometry import unproject_depth_map_to_point_map
+from preproc_another.vggt.vggt.utils.helper import create_pixel_coordinate_grid, randomly_limit_trues
+from preproc_another.vggt.vggt.dependency.track_predict import predict_tracks
+from preproc_another.vggt.vggt.dependency.np_to_pycolmap import batch_np_matrix_to_pycolmap, batch_np_matrix_to_pycolmap_wo_track
 
 
 # TODO: add support for masks

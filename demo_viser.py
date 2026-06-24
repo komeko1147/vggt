@@ -24,11 +24,11 @@ try:
 except ImportError:
     print("onnxruntime not found. Sky segmentation may not work.")
 
-from visual_util import segment_sky, download_file_from_url
-from vggt.models.vggt import VGGT
-from vggt.utils.load_fn import load_and_preprocess_images
-from vggt.utils.geometry import closed_form_inverse_se3, unproject_depth_map_to_point_map
-from vggt.utils.pose_enc import pose_encoding_to_extri_intri
+from preproc_another.vggt.visual_util import segment_sky, download_file_from_url
+from preproc_another.vggt.vggt.models.vggt import VGGT
+from preproc_another.vggt.vggt.utils.load_fn import load_and_preprocess_images
+from preproc_another.vggt.vggt.utils.geometry import closed_form_inverse_se3, unproject_depth_map_to_point_map
+from preproc_another.vggt.vggt.utils.pose_enc import pose_encoding_to_extri_intri
 
 
 def viser_wrapper(

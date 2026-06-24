@@ -7,7 +7,7 @@
 import argparse
 from hydra import initialize, compose
 from omegaconf import DictConfig, OmegaConf
-from trainer import Trainer
+from preproc_another.vggt.training.trainer import Trainer
 
 
 def main():

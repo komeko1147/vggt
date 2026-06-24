@@ -147,3 +147,7 @@ skyseg.onnx
 # pixi environments
 .pixi
 *.egg-info
+
+# Local notes and credentials
+token.txt
+*.pdf

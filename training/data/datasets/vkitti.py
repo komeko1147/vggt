@@ -13,8 +13,8 @@ import glob
 import cv2
 import numpy as np
 
-from data.dataset_util import *
-from data.base_dataset import BaseDataset
+from preproc_another.vggt.training.data.dataset_util import *
+from preproc_another.vggt.training.data.base_dataset import BaseDataset
 
 
 class VKittiDataset(BaseDataset):
